@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "732706925465",
+    "project_id": "pisochollo-73b78",
+    "storage_bucket": "pisochollo-73b78.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732706925465:android:ec636db8c9b29df82f8108",
+        "android_client_info": {
+          "package_name": "com.example.pisochollo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2ngZSwA6_-vC8ZoV9dgmYZrhSH9Ts3lo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

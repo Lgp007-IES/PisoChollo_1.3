@@ -28,7 +28,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="6dp"
-        android:text="Usuario"
+        android:text="Correo electrónico"
         android:textColor="@color/textoPrincipal"
         android:textSize="14sp"
         android:textStyle="bold" />
@@ -39,8 +39,8 @@
         android:layout_height="52dp"
         android:layout_marginBottom="18dp"
         android:background="@drawable/bg_input"
-        android:hint="Ej. admin"
-        android:inputType="textPersonName"
+        android:hint="correo@ejemplo.com"
+        android:inputType="textEmailAddress"
         android:paddingHorizontal="16dp"
         android:textColor="@color/textoPrincipal"
         android:textColorHint="@color/textoSecundario" />
@@ -87,5 +87,15 @@
         android:textAllCaps="false"
         android:textColor="@color/colorAcento"
         android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnRecoverPass"
+        style="?attr/borderlessButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="¿Olvidaste tu contraseña? Recuperar"
+        android:textAllCaps="false"
+        android:textColor="@color/textoSecundario"
+        android:textSize="13sp" />
 
 </LinearLayout>
