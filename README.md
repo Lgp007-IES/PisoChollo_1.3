@@ -2,7 +2,10 @@
 
 Aplicación Android desarrollada en **Kotlin** para la asignatura de **Programación Multimedia y Dispositivos Móviles**.
 
+Para parte de la redaccion, la IA ha sido usada. 
+Para dar estilo markdown al readme, la IA se ha encargado de eso.
 ---
+
 
 ## Historial de versiones
 
@@ -39,6 +42,15 @@ Aplicación Android desarrollada en **Kotlin** para la asignatura de **Programac
 * **Borrado de pisos (`DialogDeletePiso`):**
   * Muestra un diálogo de confirmación antes de eliminar el elemento de la lista y notificar con `notifyItemRemoved()`.
 
+### Versión 1.3 — Autenticación con Firebase y SharedPreferences
+
+* Integración de **Firebase Authentication** (`google-services.json` + SDK `firebase-auth`).
+* **Registro con verificación (`RegisterActivity`):** Creación de usuarios con correo y contraseña, validación de errores comunes (usuario existente, contraseña débil, email inválido) y envío automático de correo de verificación (`sendEmailVerification`).
+* **Login verificado (`LoginActivity`):** Inicio de sesión contra Firebase bloqueando el acceso a cuentas cuyo correo aún no haya sido confirmado (`isEmailVerified`).
+* **Recuperación de contraseña:** Envío de correo de restablecimiento (`sendPasswordResetEmail`) directamente desde la pantalla de login.
+* **Persistencia de sesión (`SharedPreferences`):** Guardado local de la sesión al iniciar correctamente para acceder directamente a `MainActivity` al volver a abrir la app.
+* **Cierre de sesión (Logout):** Botón **Salir** en la barra superior de `MainActivity` que ejecuta `Firebase.auth.signOut()`, limpia las `SharedPreferences` y redirige a `LoginActivity`.
+
 ---
 
 ## Estructura del proyecto
@@ -73,3 +85,4 @@ com.example.login_proyecto
 |── objects_models
     ── Repository.kt              #Repositorio inicial en memoria
 ```
+
